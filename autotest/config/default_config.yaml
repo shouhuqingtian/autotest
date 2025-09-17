@@ -1,0 +1,27 @@
+# 自动化测试框架默认配置
+
+# 运行器配置
+runner:
+  parallel: false  # 是否并行执行测试
+  max_workers: 5   # 最大工作线程数
+  timeout: 300     # 测试超时时间（秒）
+
+# 报告配置
+report:
+  output_dir: ./reports  # 报告输出目录
+  formats:              # 报告格式
+    - html
+    - json
+  title: 自动化测试报告  # 报告标题
+
+# 日志配置
+logging:
+  level: INFO     # 日志级别
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"  # 日志格式
+  output_dir: ./logs  # 日志输出目录
+  file_name: autotest.log  # 日志文件名
+
+# 测试用例配置
+testcase:
+  dir: ./testcases  # 测试用例目录
+  pattern: test_*.py  # 测试用例文件匹配模式
